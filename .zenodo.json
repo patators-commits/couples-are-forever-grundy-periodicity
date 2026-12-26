@@ -1,0 +1,31 @@
+{
+  "title": "A Finite Period Criterion and an Even\u2013Odd Characterization of Eventual Periodicity for the Couples Are Forever Grundy Sequence",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of A Finite Period Criterion and an Even\u2013Odd Characterization of Eventual Periodicity for the Couples Are Forever Grundy Sequence (proved theorems: Arxiv.\u00ab2609.30302\u00bb.couples_are_forever_period_iff, Arxiv.\u00ab2609.30302\u00bb.couples_are_forever_eventually_periodic_iff). The genuine mex\u2013XOR recurrence supports two substantive periodicity characterizations whose converses require nontrivial mathematical arguments. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/couples-are-forever-grundy-periodicity",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

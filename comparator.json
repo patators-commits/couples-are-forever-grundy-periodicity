@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv.\u00ab2609.30302\u00bb.couples_are_forever_period_iff",
+    "Arxiv.\u00ab2609.30302\u00bb.couples_are_forever_eventually_periodic_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
