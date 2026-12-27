@@ -7,13 +7,13 @@ public import Mathlib.Tactic
 
 @[expose] public section
 
-namespace Arxiv.«2609.30302»
+namespace Arxiv2609_30302
 
-end Arxiv.«2609.30302»
+end Arxiv2609_30302
 
 namespace Stage3Shunt
 
-open Arxiv.«2609.30302»
+open Arxiv2609_30302
 
 lemma mex_iff (n k : ℕ) (hn : 2 < n) :
     grundy n = k ↔ (∀ x < k, Cut n x) ∧ ¬ Cut n k := by
@@ -332,7 +332,7 @@ lemma capped_period {N p B : ℕ} (hN : 2 < N) (hp : 0 < p)
 
 end Stage3Shunt
 
-namespace Arxiv.«2609.30302»
+namespace Arxiv2609_30302
 
 open Stage3Shunt
 
@@ -434,4 +434,4 @@ theorem couples_are_forever_eventually_periodic_iff :
     rw [min_eq_left h₂.le, min_eq_left h₁.le] at heq
     exact heq
 
-end Arxiv.«2609.30302»
+end Arxiv2609_30302

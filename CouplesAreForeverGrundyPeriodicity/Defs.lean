@@ -6,7 +6,7 @@ public import Mathlib.Tactic
 
 @[expose] public section
 
-namespace Arxiv.«2609.30302»
+namespace Arxiv2609_30302
 
 noncomputable def grundy (n : ℕ) : ℕ :=
   if n ≤ 2 then 0 else
@@ -17,11 +17,11 @@ decreasing_by
     simp only [Finset.mem_Ico] at *
     omega
 
-end Arxiv.«2609.30302»
+end Arxiv2609_30302
 
 namespace Stage3Shunt
 
-open Arxiv.«2609.30302»
+open Arxiv2609_30302
 
 def Cut (n x : ℕ) : Prop :=
   ∃ a b : ℕ, 0 < a ∧ 0 < b ∧ a + b = n ∧
@@ -53,8 +53,8 @@ def Short (N p : ℕ) : Prop :=
 
 end Stage3Shunt
 
-namespace Arxiv.«2609.30302»
+namespace Arxiv2609_30302
 
 open Stage3Shunt
 
-end Arxiv.«2609.30302»
+end Arxiv2609_30302

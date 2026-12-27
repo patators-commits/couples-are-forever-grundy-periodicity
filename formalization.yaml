@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "A Finite Period Criterion and an Even–Odd Characterization of Eventual Periodicity for the Couples Are Forever Grundy Sequence"
-  description: "Machine-checked Lean 4.37.1 formalization of A Finite Period Criterion and an Even–Odd Characterization of Eventual Periodicity for the Couples Are Forever Grundy Sequence (proved theorems: Arxiv.«2609.30302».couples_are_forever_period_iff, Arxiv.«2609.30302».couples_are_forever_eventually_periodic_iff). The genuine mex–XOR recurrence supports two substantive periodicity characterizations whose converses require nontrivial mathematical arguments. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
+  description: "Machine-checked Lean 4.37.1 formalization of A Finite Period Criterion and an Even–Odd Characterization of Eventual Periodicity for the Couples Are Forever Grundy Sequence (proved theorems: Arxiv2609_30302.couples_are_forever_period_iff, Arxiv2609_30302.couples_are_forever_eventually_periodic_iff). The genuine mex–XOR recurrence supports two substantive periodicity characterizations whose converses require nontrivial mathematical arguments. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
   authors:
     - "Aleksei Voskresenskii"
   license: "Apache-2.0"
@@ -28,7 +28,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Complete sorry-free Lean 4.37.1 formalization of Arxiv.«2609.30302».couples_are_forever_period_iff, Arxiv.«2609.30302».couples_are_forever_eventually_periodic_iff using zero sorry, zero native_decide, and only standard Lean axioms [propext, Classical.choice, Quot.sound]."
+  scope: "Complete sorry-free Lean 4.37.1 formalization of Arxiv2609_30302.couples_are_forever_period_iff, Arxiv2609_30302.couples_are_forever_eventually_periodic_iff using zero sorry, zero native_decide, and only standard Lean axioms [propext, Classical.choice, Quot.sound]."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -65,13 +65,13 @@ review:
 alignment:
   namespace: ""
   statements:
-    - source: "Main Theorem (Arxiv.«2609.30302».couples_are_forever_period_iff)"
-      lean: "Arxiv.«2609.30302».couples_are_forever_period_iff"
+    - source: "Main Theorem (Arxiv2609_30302.couples_are_forever_period_iff)"
+      lean: "Arxiv2609_30302.couples_are_forever_period_iff"
       module: "Solution"
       status: "proved"
       note: "Machine-checked sorry-free proof in Lean 4.37.1."
-    - source: "Main Theorem (Arxiv.«2609.30302».couples_are_forever_eventually_periodic_iff)"
-      lean: "Arxiv.«2609.30302».couples_are_forever_eventually_periodic_iff"
+    - source: "Main Theorem (Arxiv2609_30302.couples_are_forever_eventually_periodic_iff)"
+      lean: "Arxiv2609_30302.couples_are_forever_eventually_periodic_iff"
       module: "Solution"
       status: "proved"
       note: "Machine-checked sorry-free proof in Lean 4.37.1."
